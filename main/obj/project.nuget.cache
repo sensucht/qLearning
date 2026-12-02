@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vI4KHPyUTfY=",
+  "success": true,
+  "projectFilePath": "/home/iwakuralain/Projects/qLearning/main/main.csproj",
+  "expectedPackageFiles": [
+    "/home/iwakuralain/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
